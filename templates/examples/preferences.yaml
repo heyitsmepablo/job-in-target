@@ -1,0 +1,35 @@
+busca:
+  cargos: ["Desenvolvedor Backend", "Engenheiro de Software", "AI Engineer"]
+  cargos_internacionais: ["Backend Engineer", "Software Engineer", "AI Engineer"]   # termos em inglês
+  palavras_chave: ["Python", "Node", "LLM"]
+  localizacao: ["São Paulo"]  # cidades aceitas para vagas híbridas e presenciais
+  # O que você aceita em cada tipo de vaga: remoto, hibrido, presencial. Use [] para não receber.
+  vagas:
+    nacionais: [remoto, hibrido, presencial]
+    internacionais: [remoto]
+  senioridade: [pleno, senior]
+  periodo: mes               # 24h | semana | mes. Comece com mes e depois passe para semana
+  paginas_por_busca: 3
+  fontes: [linkedin, indeed, gupy, greenhouse, lever, ashby, remotive]
+  empresas_alvo_ats:         # o "slug" da empresa na URL do ATS, ex.: job-boards.greenhouse.io/<slug>
+    greenhouse: ["nubank"]
+    lever: []
+    ashby: []
+
+filtros:
+  blacklist_empresas: []
+  blacklist_termos: ["estágio", "PJ sem CLT"]
+  idiomas_vaga: [pt, en]
+  salario_minimo: null
+
+triagem:
+  nota_minima: 70
+  priorizar: [recentes, poucos_candidatos]
+
+limites:
+  candidaturas_por_dia: 15
+  sessoes_por_dia: 2
+  pausa_entre_acoes_seg: [3, 8]   # ritmo humano
+
+envio:
+  confirmacao_humana: sempre      # único valor aceito

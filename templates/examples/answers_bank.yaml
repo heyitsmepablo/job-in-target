@@ -1,0 +1,18 @@
+# Respostas reutilizáveis nos formulários. Copie para profile/answers_bank.yaml e ajuste.
+# O preenchimento automático só usa uma resposta quando o rótulo do campo bate exatamente
+# (ignorando acentos e caixa) com `pergunta` ou com um dos `sinonimos`.
+respostas:
+  - pergunta: "Pretensão salarial"
+    sinonimos: ["Salary expectations", "Qual a sua pretensão salarial?"]
+    resposta: "PREENCHA"
+  - pergunta: "Disponibilidade para início"
+    sinonimos: ["When can you start?", "Notice period"]
+    resposta: "PREENCHA"
+  - pergunta: "Você precisa de visto para trabalhar?"
+    sinonimos: ["Will you now or in the future require sponsorship for employment visa status?"]
+    resposta: "PREENCHA"
+  - pergunta: "Você é uma pessoa com deficiência (PCD)?"
+    resposta: "PREENCHA"
+  - pergunta: "Por que esta empresa?"
+    sinonimos: ["Why do you want to work here?"]
+    resposta: "PREENCHA com um modelo; o agente adapta por vaga"

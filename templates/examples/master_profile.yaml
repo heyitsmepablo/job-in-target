@@ -1,0 +1,41 @@
+# Modelo do perfil-mestre. Copie para profile/master_profile.yaml e troque TUDO pelos seus dados.
+# O validador só deixa entrar no CV o que estiver aqui: quanto mais completo, melhor.
+dados:
+  nome: "Fulana de Tal"
+  email: "fulana@example.com"
+  telefone: "+55 11 90000-0000"
+  cidade: "São Paulo, SP"
+  links:
+    linkedin: "https://www.linkedin.com/in/fulana"
+    github: "https://github.com/fulana"
+resumo:
+  pt: "Desenvolvedora backend com foco em Python e PostgreSQL."
+  en: "Backend developer focused on Python and PostgreSQL."
+experiencias:
+  - id: acme
+    empresa: "Acme"
+    cargo: "Desenvolvedora Backend"
+    cargo_en: "Backend Developer"
+    inicio: "03/2022"
+    fim: null            # null = emprego atual
+    local: "Remoto"
+    conquistas:
+      - id: acme-latencia
+        texto: "Reduzi a latência p95 da API de pedidos de 800ms para 480ms com cache em Redis"
+        metricas: ["40%", "800ms", "480ms"]
+        skills: ["Python", "Redis"]
+      - id: acme-migracao
+        texto: "Participei da migração do banco de dados de MySQL para PostgreSQL"
+        metricas: []
+        skills: ["MySQL", "PostgreSQL"]
+formacao:
+  - instituicao: "USP"
+    curso: "Ciência da Computação"
+    curso_en: "Computer Science"
+    inicio: 2017
+    fim: 2021
+skills: ["Python", "PostgreSQL", "MySQL", "Redis", "Docker"]
+idiomas:
+  - { idioma: "Português", nivel: "nativo", idioma_en: "Portuguese", nivel_en: "native" }
+  - { idioma: "Inglês", nivel: "avançado", idioma_en: "English", nivel_en: "advanced" }
+certificacoes: []

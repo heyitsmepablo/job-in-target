@@ -1,0 +1,12 @@
+{{ perfil.dados.nome }}
+{{ perfil.dados.email }}{% if perfil.dados.telefone %} | {{ perfil.dados.telefone }}{% endif %}
+
+{{ data.strftime('%d/%m/%Y') if idioma == 'pt' else data.strftime('%Y-%m-%d') }}
+
+{{ vaga.empresa }}
+{{ 'Ref.:' if idioma == 'pt' else 'Re:' }} {{ vaga.titulo }}
+
+{{ corpo }}
+
+{{ 'Atenciosamente,' if idioma == 'pt' else 'Best regards,' }}
+{{ perfil.dados.nome }}
